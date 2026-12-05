@@ -10,8 +10,8 @@ Página personal con mi CV y mis proyectos de software minero.
 - `index.html`: portafolio (proyectos, experiencia, formación, liderazgo, habilidades, contacto).
 - `cv.html`: CV en formato A4. Botón "Guardar como PDF" para descargarlo.
 - `assets/css/style.css`: estilos.
-- `assets/js/main.js`: menú del celular, filtro de proyectos y animaciones.
-- `assets/img/`: foto, logos y capturas de los proyectos.
+- `assets/js/main.js`: modo claro/oscuro, menú activo, pestañas de X-BLAST, filtro de proyectos, visor de imágenes y animaciones.
+- `assets/img/`: fotos, logos, capturas de X-BLAST (`xblast/`) y certificados (`certificados/`, cada uno con versión `-min` para la miniatura).
 - `assets/docs/`: documentos descargables.
 
 ## Cómo actualizar
