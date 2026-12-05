@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Felix Bautista Layme | Ingeniería de Minas y Software Minero</title>
+  <meta name="description" content="Felix Fernando Bautista Layme: estudiante de Ingeniería de Minas (UNA Puno) que desarrolla software para voladura, ventilación, topografía, monitoreo de ruido y gestión SSOMA.">
+  <meta property="og:title" content="Felix Bautista Layme | Ingeniería de Minas y Software Minero">
+  <meta property="og:description" content="CV y portafolio: X-BLAST, SONOMIN, AERO FILEX, FBL SSOMA, FBL TOPOGRAFÍA y más.">
+  <meta property="og:image" content="https://felixffbl26-cmd.github.io/assets/img/foto-campo.webp">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <a href="#inicio" class="nav__brand">Felix Bautista</a>
+    <button class="nav__toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">Menú</button>
+    <nav class="nav__links" id="navLinks">
+      <a href="#proyectos">Proyectos</a>
+      <a href="#experiencia">Experiencia</a>
+      <a href="#campo">En campo</a>
+      <a href="#formacion">Formación</a>
+      <a href="#liderazgo">Liderazgo</a>
+      <a href="#habilidades">Habilidades</a>
+      <a href="#contacto">Contacto</a>
+      <a href="cv.html" class="nav__cta">CV imprimible</a>
+    </nav>
+  </div>
+</header>
+
+<!-- PORTADA -->
+<section class="hero" id="inicio">
+  <div class="hero__bg" aria-hidden="true"></div>
+  <div class="container hero__grid">
+    <div class="hero__text">
+      <p class="eyebrow">Ingeniería de Minas · UNA Puno</p>
+      <h1>Felix Fernando<br>Bautista Layme</h1>
+      <p class="hero__lead">Asistente SSOMA en EMICOH S.A. y estudiante de Ingeniería de Minas del décimo superior. Llevo la experiencia de mina al software: desarrollo herramientas para <strong>voladura, ventilación, topografía subterránea, monitoreo de ruido y gestión SSOMA</strong>, pensadas para la pequeña y mediana minería peruana.</p>
+      <div class="hero__actions">
+        <a href="#proyectos" class="btn btn--primary">Ver proyectos</a>
+        <a href="cv.html" class="btn btn--ghost">Ver CV</a>
+        <a href="https://www.linkedin.com/in/felix-bautista-layme-65778b200/" target="_blank" rel="noopener" class="btn btn--ghost">LinkedIn</a>
+        <a href="https://github.com/felixffbl26-cmd" target="_blank" rel="noopener" class="btn btn--ghost">GitHub</a>
+      </div>
+    </div>
+    <div class="hero__photo">
+      <img src="assets/img/foto-campo.webp" alt="Felix Fernando Bautista Layme en una unidad minera, con casco y chaleco de seguridad" width="640" height="800">
+      <p class="hero__place">Puno, Perú</p>
+    </div>
+  </div>
+  <div class="container">
+    <dl class="stats">
+      <div><dt>10+</dt><dd>herramientas de software minero desarrolladas</dd></div>
+      <div><dt>EMICOH S.A.</dt><dd>Asistente SSOMA, de practicante a trabajador</dd></div>
+      <div><dt>2 países</dt><dd>de formación: Perú y Argentina</dd></div>
+      <div><dt>Décimo superior</dt><dd>en Ingeniería de Minas, UNA Puno</dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- SOBRE MI -->
+<section class="section" id="sobre-mi">
+  <div class="container narrow">
+    <h2 class="section__title">Sobre mí</h2>
+    <p class="big">Combino tres cosas: formación en Ingeniería de Minas, experiencia en campo (topografía subterránea en Cusco y, hoy, seguridad en la Unidad Minera Sagrado Huayna, en Puno) y desarrollo de software. Cuando veo un proceso que se hace a mano en mina, como un plan de emergencias, una malla de voladura o un registro de ruido, construyo la herramienta que lo resuelve.</p>
+    <p>Trabajo con IA como parte de mi método: diseño la solución desde la ingeniería y la normativa, y uso asistentes como Claude para programar más rápido, revisar código y documentar. Así una sola persona puede sacar adelante apps Android, plataformas web y software de escritorio que se usan en casos reales.</p>
+  </div>
+</section>
+
+<!-- PROYECTOS -->
+<section class="section section--alt" id="proyectos">
+  <div class="container">
+    <h2 class="section__title">Proyectos</h2>
+    <p class="section__intro">Software que he creado para resolver problemas concretos de la minería. Cada proyecto indica su estado y sus enlaces.</p>
+
+    <div class="filters" role="tablist" aria-label="Filtrar proyectos">
+      <button class="filter is-active" data-filter="todos">Todos</button>
+      <button class="filter" data-filter="operaciones">Operaciones mineras</button>
+      <button class="filter" data-filter="ssoma">Seguridad y SSOMA</button>
+      <button class="filter" data-filter="datos">Datos y geoestadística</button>
+      <button class="filter" data-filter="web">Web y apps</button>
+    </div>
+
+    <!-- Destacados -->
+    <div class="projects">
+
+      <article class="project project--wide" data-cat="operaciones">
+        <div class="project__media project__media--shot">
+          <img src="assets/img/xblast-ui.webp" alt="Interfaz de X-BLAST con cinta de opciones, explorador de capas y visor 3D" loading="lazy">
+        </div>
+        <div class="project__body">
+          <div class="project__head">
+            <h3>X-BLAST</h3>
+            <span class="tag tag--live">Código abierto</span>
+          </div>
+          <p class="project__kicker">Diseño, simulación y optimización de voladura de rocas</p>
+          <p>Software de escritorio que no solo dibuja la malla: evalúa el disparo completo, con el flujo de una oficina real de perforación y voladura: geometría, carga, secuencia, análisis, optimización y reporte.</p>
+          <ul class="bullets">
+            <li>Dimensionamiento automático con Konya-Walter, Langefors-Kihlström, Ash y Pearse.</li>
+            <li>Burden de alivio por taladro y volumen de responsabilidad por teselación de Voronoi.</li>
+            <li>Secuencias por patrón de amarre o vector de dirección, catálogo de explosivos y detonadores electrónicos.</li>
+            <li>Módulo subterráneo, visor 3D sobre topografía real y reportes PDF.</li>
+          </ul>
+          <p class="stack">Python · PySide6 · PyVista / VTK · NumPy</p>
+          <p class="credit">Desarrollado a partir de la base abierta de Brandon Quispe Tapia.</p>
+          <div class="links">
+            <a href="https://github.com/felixffbl26-cmd/SOFTWARE-DE-VOLADURA" target="_blank" rel="noopener">Ver código en GitHub</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project" data-cat="ssoma web">
+        <div class="project__media project__media--logo" style="--bg:#0B1626">
+          <img src="assets/img/sonomin.svg" alt="Logo de SONOMIN" loading="lazy">
+        </div>
+        <div class="project__body">
+          <div class="project__head">
+            <h3>SONOMIN</h3>
+            <span class="tag tag--live">En línea</span>
+          </div>
+          <p class="project__kicker">Monitoreo de ruido en minería en tiempo real</p>
+          <p>App Android que mide el ruido ocupacional en campo, sella cada foto con los datos de la medición y envía todo a la nube. Un tablero web muestra el mapa de ruido y genera informes automáticos en Excel, PDF y mapas.</p>
+          <ul class="bullets">
+            <li>Trabaja sin señal: las mediciones quedan en cola y se envían solas.</li>
+            <li>Recorridos, monitoreos y jornadas con puntos de control.</li>
+            <li>Base de datos con seguridad por filas y acceso solo para personal autorizado.</li>
+          </ul>
+          <p class="stack">Kotlin · Jetpack Compose · Supabase · Python · GitHub Actions</p>
+          <p class="credit">FIM UNA Puno. Asesor: Ing. Lesmes Gabriel Calsina Paricahua.</p>
+          <div class="links">
+            <a href="https://github.com/felixffbl26-cmd/sonomin" target="_blank" rel="noopener">Ver código</a>
+            <a href="https://felixffbl26-cmd.github.io/sonomin/" target="_blank" rel="noopener">Tablero web (acceso con cuenta)</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project" data-cat="operaciones ssoma">
+        <div class="project__media project__media--logo" style="--bg:#0E2A5C">
+          <img src="assets/img/aerofilex.webp" alt="Logo de AERO FILEX" loading="lazy">
+        </div>
+        <div class="project__body">
+          <div class="project__head">
+            <h3>AERO FILEX <span class="alias">VentApp</span></h3>
+            <span class="tag tag--dev">En desarrollo</span>
+          </div>
+          <p class="project__kicker">Ingeniería de ventilación minera en el celular</p>
+          <p>App Android para evaluar la ventilación de labores subterráneas según el Anexo 38 del D.S. 024-2016-EM: caudal requerido por personal y por flota diésel, secciones de labor y matriz de cumplimiento.</p>
+          <ul class="bullets">
+            <li>Catálogo de flota: scoops, dumpers, jumbos, camiones y equipos auxiliares.</li>
+            <li>Secciones baúl, herradura, rectangular y circular; perfiles de minería artesanal a trackless.</li>
+            <li>Módulos experimentales: simulación CFD simplificada, anemómetro por cámara y medición acústica.</li>
+          </ul>
+          <p class="stack">Kotlin · Jetpack Compose · Room</p>
+          <div class="links">
+            <a href="#contacto">Solicitar demo o APK</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project" data-cat="ssoma web">
+        <div class="project__media project__media--logo" style="--bg:#F4F6F8">
+          <img src="assets/img/fbl-ssoma.webp" alt="Logo de FBL SSOMA" loading="lazy">
+        </div>
+        <div class="project__body">
+          <div class="project__head">
+            <h3>FBL SSOMA</h3>
+            <span class="tag tag--live">En línea</span>
+          </div>
+          <p class="project__kicker">Plataforma de inspecciones SSOMA con IA</p>
+          <p>Plataforma web y app Android para la pequeña minería: inspecciones de campo con fotos, análisis con IA, informes Word automáticos, registro de incidentes y generadores de documentos legales.</p>
+          <ul class="bullets">
+            <li>Roles de usuario y seguridad por filas en la base de datos.</li>
+            <li>Inspecciones con foto, GPS y coordenadas UTM, con marcas sobre la imagen.</li>
+            <li>Funciona como app instalable (PWA) y como APK Android.</li>
+          </ul>
+          <p class="stack">React · TypeScript · Vite · Supabase · Gemini · Android</p>
+          <div class="links">
+            <a href="https://fbl-ssoma.pages.dev" target="_blank" rel="noopener">Abrir plataforma (acceso con cuenta)</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project" data-cat="ssoma">
+        <div class="project__media project__media--type" style="--bg:#13243B">
+          <span>PPRE<br><small>Art. 148 · D.S. 024-2016-EM</small></span>
+        </div>
+        <div class="project__body">
+          <div class="project__head">
+            <h3>Automatización de documentos SSOMA</h3>
+            <span class="tag tag--live">Usado en casos reales</span>
+          </div>
+          <p class="project__kicker">Generador del Plan de Preparación y Respuesta ante Emergencias</p>
+          <p>Herramienta que arma en minutos el PPRE completo en Word, listo para presentar, a partir de pocos datos de la concesión. También apoya la preparación de expedientes IGAFOM para pequeños productores.</p>
+          <ul class="bullets">
+            <li>Autocompleta con GEOCATMIN, INGEMMET, REINFO, MINSA, COFOPRI e INEI, incluso sin internet.</li>
+            <li>Pega la lista del personal tal como llega por WhatsApp y arma brigadas y organización de respuesta.</li>
+            <li>Genera matriz de riesgos a colores, tabla de coordenadas formato DREM y planos de ubicación y evacuación.</li>
+          </ul>
+          <p class="stack">HTML · JavaScript · generación de Word</p>
+          <div class="links">
+            <a href="#contacto">Solicitar una demostración</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project" data-cat="operaciones">
+        <div class="project__media project__media--type" style="--bg:#0B1626">
+          <span>FBL<br>TOPOGRAFÍA</span>
+        </div>
+        <div class="project__body">
+          <div class="project__head">
+            <h3>FBL TOPOGRAFÍA</h3>
+            <span class="tag tag--dev">En desarrollo</span>
+          </div>
+          <p class="project__kicker">App de topografía para minería subterránea</p>
+          <p>App Android nativa para registrar y procesar levantamientos subterráneos en campo y obtener el plano sin pasar por varias hojas de cálculo.</p>
+          <ul class="bullets">
+            <li>Estación total por libreta o importando CSV y TXT.</li>
+            <li>Brújula y cinta: modos cordel, radiación y Brunton colgada; ángulos sexagesimales y rumbos.</li>
+            <li>Salidas: plano en DXF, sólido 3D de la labor, informe PDF con carátula y reporte CSV.</li>
+            <li>Coordenadas UTM WGS84 (zonas 17S, 18S y 19S) o sistema local.</li>
+          </ul>
+          <p class="stack">Kotlin · C++ · DXF</p>
+          <p class="credit">Construida sobre el motor geométrico de UKHU, proyecto de Brandon Quispe Tapia.</p>
+          <p class="note">Complementa la guía de levantamiento topográfico subterráneo que preparé para la UNA Puno.</p>
+        </div>
+      </article>
+
+      <article class="project" data-cat="web">
+        <div class="project__media project__media--shot">
+          <img src="assets/img/emicoh-web.jpg" alt="Equipo de trabajo de EMICOH S.A. en Phara, Sandia, Puno" loading="lazy">
+        </div>
+        <div class="project__body">
+          <div class="project__head">
+            <h3>Web institucional de EMICOH S.A.</h3>
+            <span class="tag tag--live">En línea</span>
+          </div>
+          <p class="project__kicker">Empresa Minera Corazón de Huayna, Phara, Sandia, Puno</p>
+          <p>Diseñé, construí y administro la página web de la empresa: presentación institucional, seguridad, medio ambiente y relación con la comunidad, con fotos reales de la operación.</p>
+          <ul class="bullets">
+            <li>Sistema de reserva de la cancha de grass con cuentas de usuario y panel de administración.</li>
+            <li>Políticas de seguridad del navegador, recuperación de cuenta por código y fotos sin metadatos de ubicación.</li>
+            <li>Optimizada para buscadores y celulares.</li>
+          </ul>
+          <p class="stack">HTML · CSS · JavaScript · Supabase · GitHub Pages</p>
+          <div class="links">
+            <a href="https://emicoh.github.io/" target="_blank" rel="noopener">Visitar la web</a>
+            <a href="https://emicoh.github.io/cancha/" target="_blank" rel="noopener">Reserva de cancha</a>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <!-- Otros proyectos -->
+    <h3 class="subhead">Más proyectos</h3>
+    <div class="mini-grid">
+
+      <article class="mini" data-cat="web">
+        <div class="project__head">
+          <h4>Yachay</h4>
+          <span class="tag tag--live">Publicado</span>
+        </div>
+        <p>App Android para grabar clases y estudiar con IA que corre en el propio celular, sin claves ni pagos: transcribe, arma apuntes, mapas de conceptos, fórmulas y tareas. Se actualiza sola desde GitHub.</p>
+        <p class="stack">Kotlin · IA en el dispositivo · OCR</p>
+        <div class="links">
+          <a href="https://github.com/felixffbl26-cmd/yachay" target="_blank" rel="noopener">Código</a>
+          <a href="https://github.com/felixffbl26-cmd/yachay/releases/latest" target="_blank" rel="noopener">Descargar APK</a>
+        </div>
+      </article>
+
+      <article class="mini" data-cat="datos web">
+        <div class="project__head">
+          <h4>Kriging Pro</h4>
+          <span class="tag tag--live">En línea</span>
+        </div>
+        <p>Aplicación web de geoestadística minera para aprender y calcular: estadística de muestras, variogramas y estimación por kriging, hecha para los cursos de la UNA Puno.</p>
+        <p class="stack">TypeScript · Python</p>
+        <div class="links">
+          <a href="https://geoestadistica-kriging-una-puno.vercel.app" target="_blank" rel="noopener">Abrir Kriging Pro</a>
+          <a href="https://github.com/felixffbl26-cmd/geoestadistica-kriging-una-puno" target="_blank" rel="noopener">Código</a>
+        </div>
+      </article>
+
+      <article class="mini" data-cat="operaciones">
+        <div class="project__head">
+          <h4>PERVOL WEB</h4>
+          <span class="tag">Código abierto</span>
+        </div>
+        <p>Suite web de perforación y voladura subterránea para diseñar y calcular desde el navegador, sin instalar nada.</p>
+        <p class="stack">Python · Streamlit</p>
+        <div class="links">
+          <a href="https://github.com/felixffbl26-cmd/pervol-web" target="_blank" rel="noopener">Código</a>
+        </div>
+      </article>
+
+      <article class="mini" data-cat="operaciones datos">
+        <div class="project__head">
+          <h4>UKHU</h4>
+          <span class="tag tag--dev">Colaboración</span>
+        </div>
+        <p>Colaboración con Brandon Quispe Tapia en una app de modelamiento minero: levantamiento con estación total y brújula, geomecánica (RMR, Q, GSI), planos, ventilación y voladura en 3D.</p>
+        <p class="stack">Kotlin · C++ · React Native</p>
+      </article>
+
+
+      <article class="mini" data-cat="datos">
+        <div class="project__head">
+          <h4>Python en Minería</h4>
+          <span class="tag">Informe</span>
+        </div>
+        <p>Informe sobre cómo aplicar Python en la ingeniería de minas: clasificación de bloques por ley de corte, control de flota, recuperación metalúrgica y limpieza de ensayes con Pandas.</p>
+        <p class="stack">Python · Pandas</p>
+        <div class="links">
+          <a href="assets/docs/Python_en_Mineria_Felix_Bautista.pdf" target="_blank" rel="noopener">Leer informe (PDF)</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCIA -->
+<section class="section" id="experiencia">
+  <div class="container narrow">
+    <h2 class="section__title">Experiencia</h2>
+    <ol class="timeline">
+      <li>
+        <div class="timeline__date">May. 2026 - Actualidad</div>
+        <div class="timeline__card">
+          <h3>Asistente de Seguridad, Salud Ocupacional y Medio Ambiente (SSOMA)</h3>
+          <p class="org">EMICOH S.A. · Unidad Minera Sagrado Huayna · Phara, Sandia, Puno</p>
+          <p class="muted">Contratado por la empresa al terminar mis prácticas preprofesionales.</p>
+          <ul class="bullets">
+            <li>Apoyo en la gestión SSOMA de la unidad en el marco del D.S. 024-2016-EM y su modificatoria D.S. 023-2017-EM.</li>
+            <li>Inspecciones de campo, capacitaciones y charlas de seguridad para el personal.</li>
+            <li>Desarrollo y administración de la web institucional y del sistema de reservas de la empresa.</li>
+          </ul>
+        </div>
+      </li>
+      <li>
+        <div class="timeline__date">Ene. 2026 - Abr. 2026</div>
+        <div class="timeline__card">
+          <h3>Practicante de SSOMA</h3>
+          <p class="org">EMICOH S.A. · Unidad Minera Sagrado Huayna · Phara, Sandia, Puno</p>
+          <p class="muted">Prácticas preprofesionales, régimen 20x10, 480 horas.</p>
+          <ul class="bullets">
+            <li>Implementación de herramientas de gestión de seguridad según el D.S. 024-2016-EM y su modificatoria D.S. 023-2017-EM.</li>
+            <li>Inspecciones de campo, capacitaciones y charlas de seguridad para el personal.</li>
+            <li>Preparación de la unidad para la fiscalización de la DREM Puno.</li>
+          </ul>
+        </div>
+      </li>
+      <li>
+        <div class="timeline__date">2025 - Actualidad</div>
+        <div class="timeline__card">
+          <h3>Desarrollador de software minero</h3>
+          <p class="org">Proyectos propios y académicos · FIM UNA Puno</p>
+          <ul class="bullets">
+            <li>Diseño y desarrollo de X-BLAST, SONOMIN, AERO FILEX, FBL SSOMA y FBL TOPOGRAFÍA.</li>
+            <li>Automatización de documentos SSOMA (PPRE, expedientes IGAFOM) para pequeños productores mineros.</li>
+          </ul>
+        </div>
+      </li>
+      <li>
+        <div class="timeline__date">Oct. 2023 - Dic. 2023</div>
+        <div class="timeline__card">
+          <h3>Asistente Técnico de Ingeniería</h3>
+          <p class="org">Concesión Minera Qory Aukilla · Cusco</p>
+          <ul class="bullets">
+            <li>Levantamientos topográficos subterráneos y replanteo de frentes.</li>
+            <li>Planos de avance en Datamine y AutoCAD.</li>
+            <li>Control de avance, medición de secciones y apoyo en el registro geomecánico.</li>
+            <li>Coordinación con Residencia para cumplir metas de producción y seguridad.</li>
+          </ul>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- EN CAMPO -->
+<section class="section section--dark" id="campo">
+  <div class="container">
+    <h2 class="section__title">En campo</h2>
+    <p class="section__intro">El software que hago nace de lo que veo en mina: interior mina, recorridos de campo y trabajo con el personal.</p>
+    <div class="gallery">
+      <figure class="g-tall"><img src="assets/img/galeria-camino.webp" alt="Felix con casco y chaleco en un camino de acceso a la unidad minera" loading="lazy"><figcaption>Recorrido de campo</figcaption></figure>
+      <figure class="g-tall"><img src="assets/img/galeria-cascada.webp" alt="Felix junto a una caída de agua durante un reconocimiento de campo" loading="lazy"><figcaption>Reconocimiento de campo</figcaption></figure>
+      <figure><img src="assets/img/galeria-labor.webp" alt="Personal en una labor subterránea iluminada por lámparas" loading="lazy"><figcaption>Interior mina, enero 2026</figcaption></figure>
+      <figure><img src="assets/img/galeria-interior-mina.webp" alt="Inspección en interior mina con lámpara y respirador" loading="lazy"><figcaption>Inspección en interior mina</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- FORMACION -->
+<section class="section section--alt" id="formacion">
+  <div class="container">
+    <h2 class="section__title">Formación</h2>
+    <div class="cards3">
+      <article class="card">
+        <p class="card__date">Actualidad</p>
+        <h3>Ingeniería de Minas</h3>
+        <p class="org">Universidad Nacional del Altiplano · Puno, Perú</p>
+        <p>Décimo superior académico.</p>
+      </article>
+      <article class="card">
+        <p class="card__date">Ene. 2025 - Jul. 2025</p>
+        <h3>Becario internacional, programa CRISCOS</h3>
+        <p class="org">Universidad Nacional de Jujuy · Argentina</p>
+        <p>Minería subterránea, geología estructural y sostenibilidad. Representante estudiantil de la UNA Puno.</p>
+      </article>
+      <article class="card">
+        <p class="card__date">2019 - 2022</p>
+        <h3>Ingeniería Industrial (estudios previos)</h3>
+        <p class="org">Universidad Peruana de Ciencias Aplicadas · Lima</p>
+        <p>Becario PRONABEC.</p>
+      </article>
+    </div>
+
+    <h3 class="subhead">Cursos y certificaciones</h3>
+    <ul class="certs">
+      <li><strong>Desafíos y Diseño en Tecnologías de Litio</strong><span>Universidad Central de Chile y SME Student Chapter, 2025</span></li>
+      <li><strong>Diseño y Planificación de Minas Subterráneas</strong><span>GEO TEKH E.I.R.L.</span></li>
+      <li><strong>Datamine Studio 3</strong><span>Certificado, nivel intermedio</span></li>
+      <li><strong>Impulsando Talento con Valores</strong><span>Asociación Ferreycorp, liderazgo y empleabilidad</span></li>
+      <li><strong>Semana de la Minería UNJU 2025</strong><span>Organizador y participante, Argentina</span></li>
+      <li><strong>Rescate minero y primeros auxilios</strong><span>BREM UNAP, capacitación de 1 año</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- LIDERAZGO -->
+<section class="section" id="liderazgo">
+  <div class="container">
+    <h2 class="section__title">Liderazgo y voluntariado</h2>
+    <div class="cards2">
+      <article class="card card--line">
+        <p class="card__date">2025 - Actualidad</p>
+        <h3>SME UCEN Chile, Student Chapter</h3>
+        <p class="org">Miembro de la Junta Directiva · Internacional</p>
+        <p>Coordinación de actividades académicas y redes estudiantiles en Latinoamérica.</p>
+      </article>
+      <article class="card card--line">
+        <p class="card__date">2024 - Actualidad</p>
+        <h3>BREM UNAP, Brigada de Rescate Minero</h3>
+        <p class="org">Miembro activo · Puno</p>
+        <p>Formación intensiva en rescate minero, primeros auxilios y gestión de seguridad.</p>
+      </article>
+      <article class="card card--line">
+        <p class="card__date">2024 - Actualidad</p>
+        <h3>Círculo de Estudios Mineros Ronald Benito López</h3>
+        <p class="org">Directivo · Puno</p>
+        <p>Gestión de talleres y cursos técnicos para la comunidad minera.</p>
+      </article>
+      <article class="card card--line">
+        <p class="card__date">2024 - Actualidad</p>
+        <h3>Amautas Mineros Puno</h3>
+        <p class="org">Líder voluntario · Puno, Juliaca</p>
+        <p>Charlas sobre minería moderna, técnica minera y responsabilidad social en colegios e instituciones.</p>
+      </article>
+      <article class="card card--line">
+        <p class="card__date">2023</p>
+        <h3>Brigadas de medio ambiente</h3>
+        <p class="org">Puno Renace 2023 · Gestión Ambiental UNA Puno</p>
+        <p>Voluntariado ambiental durante todo el año.</p>
+      </article>
+      <article class="card card--line">
+        <p class="card__date">2019 - 2021</p>
+        <h3>Voluntario PRONABEC</h3>
+        <p class="org">Lima</p>
+        <p>Organización de eventos de ayuda social y donaciones para niños y adultos mayores.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- HABILIDADES -->
+<section class="section section--alt" id="habilidades">
+  <div class="container">
+    <h2 class="section__title">Habilidades</h2>
+    <div class="skills">
+      <div>
+        <h3>Diseño y planeamiento minero</h3>
+        <ul class="chips">
+          <li>Datamine Studio 3</li><li>JKSimBlast</li><li>AutoCAD</li><li>Civil 3D</li><li>Inventor</li><li>ArcGIS</li><li>Topografía subterránea</li><li>Perforación y voladura</li><li>Ventilación de minas</li><li>Geoestadística</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Seguridad y normativa</h3>
+        <ul class="chips">
+          <li>D.S. 024-2016-EM</li><li>D.S. 023-2017-EM</li><li>PPRE</li><li>IGAFOM</li><li>Inspecciones de seguridad</li><li>Rescate minero</li><li>Primeros auxilios</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Programación y datos</h3>
+        <ul class="chips">
+          <li>Python</li><li>Pandas</li><li>PySide6 y PyVista</li><li>Streamlit</li><li>Kotlin y Jetpack Compose</li><li>TypeScript y React</li><li>HTML, CSS y JavaScript</li><li>SQL y Supabase</li><li>R</li><li>Excel</li><li>Git y GitHub</li><li>Desarrollo asistido con IA (Claude)</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Idiomas</h3>
+        <ul class="chips">
+          <li>Español nativo</li><li>Inglés intermedio</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<section class="contact" id="contacto">
+  <div class="hero__bg" aria-hidden="true"></div>
+  <div class="container narrow contact__inner">
+    <h2>Conversemos</h2>
+    <p>Estoy abierto a proyectos y colaboraciones en seguridad, operaciones, planeamiento y transformación digital minera. Si quieres una demostración de alguna herramienta, escríbeme.</p>
+    <div class="contact__links">
+      <a href="mailto:felixffbl.26@gmail.com" class="btn btn--primary">felixffbl.26@gmail.com</a>
+      <a href="https://www.linkedin.com/in/felix-bautista-layme-65778b200/" target="_blank" rel="noopener" class="btn btn--ghost">LinkedIn</a>
+      <a href="https://github.com/felixffbl26-cmd" target="_blank" rel="noopener" class="btn btn--ghost">GitHub</a>
+    </div>
+    <p class="muted small">Referencias disponibles a solicitud.</p>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <p>Felix Fernando Bautista Layme · Puno, Perú · <span id="year">2026</span></p>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>

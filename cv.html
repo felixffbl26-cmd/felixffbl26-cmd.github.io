@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CV | Felix Fernando Bautista Layme</title>
+  <meta name="description" content="Currículum de Felix Fernando Bautista Layme, estudiante de Ingeniería de Minas (UNA Puno).">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root { --navy:#0B1626; --ink:#18212F; --text:#3A4556; --muted:#6B7686; --line:#E3E0D8; --copper:#C8743A; --copper-dark:#A95D27; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #E9E7E2; font: 13.5px/1.5 "Inter", system-ui, sans-serif; color: var(--text); }
+    a { color: var(--copper-dark); text-decoration: none; }
+    h1, h2, h3 { font-family: "Sora", system-ui, sans-serif; color: var(--ink); margin: 0; line-height: 1.2; }
+    .toolbar { width: 210mm; max-width: 100%; margin: 24px auto 12px; display: flex; justify-content: space-between; gap: 12px; }
+    .toolbar a, .toolbar button { font: 600 14px "Inter", sans-serif; padding: 9px 18px; border-radius: 999px; border: 1px solid var(--navy); background: #fff; color: var(--navy); cursor: pointer; }
+    .toolbar button { background: var(--navy); color: #fff; }
+    .page { width: 210mm; max-width: 100%; min-height: 297mm; margin: 0 auto 40px; background: #fff; padding: 16mm 16mm 14mm; box-shadow: 0 10px 30px rgba(0,0,0,.08); }
+    header { display: grid; grid-template-columns: 1fr auto; gap: 20px; align-items: center; padding-bottom: 14px; border-bottom: 2px solid var(--navy); }
+    header h1 { font-size: 27px; font-weight: 800; letter-spacing: -.3px; }
+    .role { color: var(--copper-dark); font-weight: 600; font-size: 14.5px; margin: 4px 0 8px; }
+    .contact { display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: 12.5px; }
+    header img { width: 92px; height: 112px; object-fit: cover; object-position: center 20%; border-radius: 8px; }
+    h2 { font-size: 13px; text-transform: uppercase; letter-spacing: 1.6px; color: var(--navy); margin: 16px 0 8px; padding-bottom: 4px; border-bottom: 1px solid var(--line); }
+    p { margin: 0 0 6px; }
+    .item { margin-bottom: 9px; }
+    .item__top { display: flex; justify-content: space-between; gap: 12px; }
+    .item h3 { font-size: 13.5px; }
+    .date { font-size: 12px; font-weight: 600; color: var(--muted); white-space: nowrap; }
+    .org { color: var(--copper-dark); font-weight: 600; font-size: 12.5px; }
+    ul { margin: 3px 0 0; padding-left: 16px; }
+    li { margin-bottom: 2px; }
+    li::marker { color: var(--copper); }
+    .proj { display: grid; grid-template-columns: repeat(2, 1fr); gap: 6px 22px; }
+    .proj div { font-size: 12.5px; }
+    .proj strong { color: var(--ink); }
+    .skills p { margin-bottom: 4px; }
+    .skills strong { color: var(--ink); }
+    .foot { margin-top: 14px; font-size: 11.5px; color: var(--muted); text-align: center; }
+    @media print {
+      @page { size: A4; margin: 14mm 15mm; }
+      body { background: #fff; }
+      .toolbar { display: none; }
+      .page { margin: 0; padding: 0; box-shadow: none; width: auto; min-height: 0; }
+      .item, .proj div, li, header { break-inside: avoid; }
+      h2 { break-after: avoid; }
+      a { color: var(--copper-dark); }
+    }
+    @media screen and (max-width: 760px) {
+      .page { padding: 22px 18px; }
+      .proj { grid-template-columns: 1fr; }
+      header { grid-template-columns: 1fr; }
+      header img { order: -1; }
+      .item__top { flex-direction: column; gap: 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <a href="index.html">Volver al portafolio</a>
+    <button onclick="window.print()">Guardar como PDF</button>
+  </div>
+
+  <main class="page">
+    <header>
+      <div>
+        <h1>Felix Fernando Bautista Layme</h1>
+        <p class="role">Asistente SSOMA · Estudiante de Ingeniería de Minas · Software para minería</p>
+        <div class="contact">
+          <span>Puno, Perú</span>
+          <a href="mailto:felixffbl.26@gmail.com">felixffbl.26@gmail.com</a>
+          <a href="https://www.linkedin.com/in/felix-bautista-layme-65778b200/">linkedin.com/in/felix-bautista-layme-65778b200</a>
+          <a href="https://github.com/felixffbl26-cmd">github.com/felixffbl26-cmd</a>
+        </div>
+      </div>
+      <img src="assets/img/foto-cv.jpg" alt="Felix Fernando Bautista Layme">
+    </header>
+
+    <h2>Perfil</h2>
+    <p>Asistente SSOMA en EMICOH S.A. y estudiante de Ingeniería de Minas del décimo superior (UNA Puno), con experiencia en topografía subterránea y en gestión SSOMA en mina. Desarrollo software para voladura, ventilación, topografía, monitoreo de ruido y documentación SSOMA, pensado para la pequeña y mediana minería. Proactivo, orientado a la seguridad y a la transformación digital del sector.</p>
+
+    <h2>Experiencia</h2>
+    <div class="item">
+      <div class="item__top"><h3>Asistente SSOMA</h3><span class="date">May. 2026 - Actualidad</span></div>
+      <p class="org">EMICOH S.A. · U.M. Sagrado Huayna · Phara, Sandia, Puno</p>
+      <ul>
+        <li>Apoyo en la gestión SSOMA de la unidad: inspecciones de campo, capacitaciones y charlas de seguridad (D.S. 024-2016-EM y D.S. 023-2017-EM).</li>
+        <li>Desarrollo y administración de la web institucional y del sistema de reservas de la empresa.</li>
+      </ul>
+    </div>
+    <div class="item">
+      <div class="item__top"><h3>Practicante de SSOMA (prácticas preprofesionales)</h3><span class="date">Ene. 2026 - Abr. 2026</span></div>
+      <p class="org">EMICOH S.A. · U.M. Sagrado Huayna · Phara, Sandia, Puno</p>
+      <ul>
+        <li>Implementación de herramientas de gestión de seguridad según D.S. 024-2016-EM y D.S. 023-2017-EM (480 h, régimen 20x10).</li>
+        <li>Inspecciones de campo, capacitaciones y charlas de seguridad; preparación de la unidad para la fiscalización de la DREM Puno.</li>
+      </ul>
+    </div>
+    <div class="item">
+      <div class="item__top"><h3>Asistente Técnico de Ingeniería</h3><span class="date">Oct. 2023 - Dic. 2023</span></div>
+      <p class="org">Concesión Minera Qory Aukilla · Cusco</p>
+      <ul>
+        <li>Levantamientos topográficos subterráneos, replanteo de frentes y planos de avance en Datamine y AutoCAD.</li>
+        <li>Control de avance, medición de secciones y apoyo en el registro geomecánico, en coordinación con Residencia.</li>
+      </ul>
+    </div>
+
+    <h2>Proyectos de software</h2>
+    <div class="proj">
+      <div><strong>X-BLAST.</strong> Diseño, simulación y optimización de voladura (Python, PyVista).</div>
+      <div><strong>SONOMIN.</strong> Monitoreo de ruido minero en tiempo real: app Android y tablero en la nube.</div>
+      <div><strong>AERO FILEX.</strong> App de ventilación minera según el Anexo 38 del D.S. 024-2016-EM.</div>
+      <div><strong>FBL SSOMA.</strong> Plataforma de inspecciones SSOMA con IA e informes Word automáticos.</div>
+      <div><strong>Generador PPRE.</strong> Automatización del Plan de Respuesta ante Emergencias (Art. 148).</div>
+      <div><strong>FBL TOPOGRAFÍA.</strong> App de levantamiento topográfico subterráneo con salida DXF y PDF.</div>
+      <div><strong>Web EMICOH S.A.</strong> Sitio institucional y reservas en línea (emicoh.github.io).</div>
+      <div><strong>Yachay y Kriging Pro.</strong> App de estudio con IA local y apps web de geoestadística.</div>
+    </div>
+
+    <h2>Formación</h2>
+    <div class="item">
+      <div class="item__top"><h3>Ingeniería de Minas, décimo superior</h3><span class="date">Actualidad</span></div>
+      <p class="org">Universidad Nacional del Altiplano · Puno</p>
+    </div>
+    <div class="item">
+      <div class="item__top"><h3>Becario internacional, programa de movilidad CRISCOS</h3><span class="date">Ene. 2025 - Jul. 2025</span></div>
+      <p class="org">Universidad Nacional de Jujuy · Argentina</p>
+      <p>Minería subterránea, geología estructural y sostenibilidad. Representante estudiantil de la UNA Puno.</p>
+    </div>
+    <div class="item">
+      <div class="item__top"><h3>Ingeniería Industrial (estudios previos), becario PRONABEC</h3><span class="date">2019 - 2022</span></div>
+      <p class="org">Universidad Peruana de Ciencias Aplicadas · Lima</p>
+    </div>
+
+    <h2>Liderazgo</h2>
+    <ul>
+      <li><strong>SME UCEN Chile Student Chapter</strong>, miembro de la Junta Directiva internacional (2025 - actualidad).</li>
+      <li><strong>BREM UNAP</strong>, Brigada de Rescate Minero: rescate, primeros auxilios y seguridad (2024 - actualidad).</li>
+      <li><strong>Círculo de Estudios Mineros Ronald Benito López</strong>, directivo (2024 - actualidad).</li>
+      <li><strong>Amautas Mineros Puno</strong>, líder voluntario: charlas de minería moderna en colegios (2024 - actualidad).</li>
+    </ul>
+
+    <h2>Cursos</h2>
+    <ul>
+      <li>Desafíos y Diseño en Tecnologías de Litio, UCEN y SME Student Chapter (2025).</li>
+      <li>Diseño y Planificación de Minas Subterráneas, GEO TEKH E.I.R.L.</li>
+      <li>Impulsando Talento con Valores, Asociación Ferreycorp.</li>
+      <li>Semana de la Minería UNJU 2025, organizador y participante.</li>
+    </ul>
+
+    <h2>Habilidades</h2>
+    <div class="skills">
+      <p><strong>Minería:</strong> Datamine Studio 3 (certificado), JKSimBlast, AutoCAD, Civil 3D, Inventor, ArcGIS, topografía subterránea, voladura, ventilación.</p>
+      <p><strong>Programación:</strong> Python (Pandas, PySide6, PyVista, Streamlit), Kotlin, TypeScript y React, SQL y Supabase, R, Excel, Git.</p>
+      <p><strong>Normativa:</strong> D.S. 024-2016-EM, D.S. 023-2017-EM, PPRE, IGAFOM.</p>
+      <p><strong>Idiomas:</strong> español nativo, inglés intermedio.</p>
+    </div>
+
+    <p class="foot">Referencias disponibles a solicitud · Portafolio: felixffbl26-cmd.github.io</p>
+  </main>
+</body>
+</html>
