@@ -37,7 +37,7 @@ document.querySelectorAll('.tab').forEach(tab => tab.addEventListener('click', (
 
 // Filtro de proyectos
 const filters = document.querySelectorAll('.filter');
-const items = document.querySelectorAll('.card, .mini');
+const items = document.querySelectorAll('.feature, .card, .mini');
 filters.forEach(btn => btn.addEventListener('click', () => {
   filters.forEach(b => b.classList.toggle('is-active', b === btn));
   const f = btn.dataset.filter;

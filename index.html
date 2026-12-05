@@ -136,7 +136,7 @@
             <h3>Desarrollador de software minero</h3>
             <p class="xp__org">Proyectos propios y académicos · FIM UNA Puno</p>
             <ul class="bullets">
-              <li>Creador de X-BLAST, SONOMIN, AERO FILEX, FBL SSOMA y FBL TOPOGRAFÍA.</li>
+              <li>Creador de X-BLAST, SONOMIN, AERO FILEX, FBL SSOMA, FBL TOPOGRAFÍA, Kriging Pro y un sistema de votación con blockchain.</li>
               <li>Automatización de documentos SSOMA (PPRE, expedientes IGAFOM) para pequeños productores mineros.</li>
             </ul>
           </div>
@@ -234,6 +234,60 @@
         <button class="filter" data-filter="web">Web y apps</button>
       </div>
 
+      <article class="feature" data-cat="datos web">
+        <div class="feature__head">
+          <div>
+            <p class="xp__date">Proyecto destacado</p>
+            <h3>Votación electrónica con blockchain</h3>
+            <p class="kicker">Elecciones estudiantiles de la Promoción 2027-I, FIM UNA Puno</p>
+          </div>
+          <span class="tag tag--live">SHA-256</span>
+        </div>
+        <p>Un sistema de votación donde cada voto se guarda como un bloque encadenado al anterior con SHA-256. Si alguien cambia un voto pasado, la cadena se rompe y la auditoría lo detecta al instante.</p>
+        <ul class="bullets bullets--2">
+          <li>Ingreso en dos pasos: código universitario y un PIN secreto de 4 dígitos generado al azar para cada elector.</li>
+          <li>Voto anónimo: la identidad solo queda como hash del código y el PIN, y nadie puede votar dos veces.</li>
+          <li>Cinco cargos en una sola cédula, con opción de voto en blanco.</li>
+          <li>Escrutinio en vivo: participación, tendencia y resultados por cargo.</li>
+          <li>Auditoría pública que recalcula cada bloque y muestra su hash y el del bloque anterior.</li>
+          <li>Panel del comité electoral para el padrón, los PINs y el reinicio de la cadena con confirmación.</li>
+        </ul>
+        <div class="shots">
+          <figure class="shot"><img src="assets/img/proyectos/votacion-auditoria.webp" alt="Auditoría pública con un bloque abierto que muestra su hash y el hash del bloque anterior" loading="lazy" data-zoom><figcaption>Auditoría pública: cada bloque guarda el hash del anterior.</figcaption></figure>
+          <figure class="shot"><img src="assets/img/proyectos/votacion-panel.webp" alt="Panel de participación en tiempo real con indicador de 70.4 por ciento" loading="lazy" data-zoom><figcaption>Participación en tiempo real.</figcaption></figure>
+          <figure class="shot shot--wide"><img src="assets/img/proyectos/votacion-escrutinio.webp" alt="Resultados de la elección para presidente en barras y gráfico circular" loading="lazy" data-zoom><figcaption>Escrutinio en vivo por cargo. Las capturas usan votos de demostración.</figcaption></figure>
+        </div>
+        <p class="stack">Python · Streamlit · SHA-256 (hashlib) · Plotly</p>
+        <div class="links"><a href="#contacto">Pedir demostración</a></div>
+      </article>
+
+      <article class="feature" data-cat="datos operaciones web">
+        <div class="feature__head">
+          <div>
+            <p class="xp__date">Proyecto destacado</p>
+            <h3>Kriging Pro: geoestadística minera</h3>
+            <p class="kicker">Simulador de estimación de recursos para el curso de Geoestadística Minera, UNA Puno</p>
+          </div>
+          <span class="tag tag--live">En línea</span>
+        </div>
+        <p>Lleva al estudiante desde los datos de sondajes hasta el informe final en siete pasos, y muestra cada cálculo en vez de esconderlo.</p>
+        <ul class="bullets bullets--2">
+          <li>Análisis exploratorio: estadística, percentiles, outliers y ley de corte, con mapas 2D y 3D de sondajes.</li>
+          <li>Variograma experimental y cuatro modelos teóricos: esférico, gaussiano, exponencial y potencial.</li>
+          <li>Kriging ordinario en un bloque o en una malla 2D, con mapa de leyes y varianza de kriging.</li>
+          <li>Cálculo paso a paso de distancias, matrices y pesos, más validación cruzada.</li>
+          <li>Valor económico del bloque, flujo de caja y sensibilidad a precio, ley, costo y recuperación.</li>
+          <li>Clasificación de recursos según JORC y NI 43-101, e informe A4 listo para imprimir.</li>
+        </ul>
+        <div class="shots">
+          <figure class="shot"><img src="assets/img/proyectos/kriging-malla.webp" alt="Mapa de calor de leyes estimadas con kriging en una malla de 10 por 10 bloques" loading="lazy" data-zoom><figcaption>Kriging en malla 2D con la ubicación de los sondajes.</figcaption></figure>
+          <figure class="shot"><img src="assets/img/proyectos/kriging-variograma.webp" alt="Variograma experimental ajustado con un modelo esférico" loading="lazy" data-zoom><figcaption>Variograma experimental y modelo esférico ajustado.</figcaption></figure>
+        </div>
+        <p class="stack">Python · Streamlit · NumPy · SciPy · Plotly. Versión web en React y TypeScript, con un módulo de "ingeniería inversa" del estimador.</p>
+        <p class="credit">Curso de Geoestadística Minera, docente Ing. Arturo R. Chayña Rodríguez.</p>
+        <div class="links"><a href="https://geoestadistica-kriging-una-puno.vercel.app" target="_blank" rel="noopener">Abrir versión web</a><a href="https://github.com/felixffbl26-cmd/KRIGING" target="_blank" rel="noopener">Código Python</a><a href="https://github.com/felixffbl26-cmd/geoestadistica-kriging-una-puno" target="_blank" rel="noopener">Código web</a></div>
+      </article>
+
       <div class="cards">
         <article class="card" data-cat="ssoma web">
           <div class="card__media" style="--bg:#0B1626"><img src="assets/img/sonomin.svg" alt="Logo de SONOMIN" loading="lazy"></div>
@@ -308,11 +362,6 @@
           <div class="card__head"><h4>Yachay</h4><span class="tag tag--live">Publicado</span></div>
           <p>App Android para grabar clases y estudiar con IA local, sin claves ni pagos. Se actualiza sola.</p>
           <div class="links"><a href="https://github.com/felixffbl26-cmd/yachay" target="_blank" rel="noopener">Código</a><a href="https://github.com/felixffbl26-cmd/yachay/releases/latest" target="_blank" rel="noopener">Descargar APK</a></div>
-        </article>
-        <article class="mini" data-cat="datos web">
-          <div class="card__head"><h4>Kriging Pro</h4><span class="tag tag--live">En línea</span></div>
-          <p>Geoestadística minera: estadística de muestras, variogramas y kriging, para los cursos de la UNA Puno.</p>
-          <div class="links"><a href="https://geoestadistica-kriging-una-puno.vercel.app" target="_blank" rel="noopener">Abrir app</a><a href="https://github.com/felixffbl26-cmd/geoestadistica-kriging-una-puno" target="_blank" rel="noopener">Código</a></div>
         </article>
         <article class="mini" data-cat="operaciones">
           <div class="card__head"><h4>PERVOL WEB</h4><span class="tag">Código abierto</span></div>
